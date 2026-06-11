@@ -170,15 +170,6 @@ Researching a lightweight, privacy-enhanced federated learning system for intrus
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rashidulhaq-coding&show_icons=true&theme=dark&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rashidulhaq-coding&layout=compact&theme=dark&hide_border=true" />
-</p>
-
----
-
 ## 🔥 Current Focus
 
 - 🏗️ Enterprise Agentic AI Systems & Multi-Agent Architectures
